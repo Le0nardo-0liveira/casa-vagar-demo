@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Casa Vagar | Site de demonstração</title>
+<meta name="description" content="Site de demonstração para clínica de estética.">
+<meta name="theme-color" content="#33391F">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+<script src="config.js"></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <p class="aviso">Demonstração: não é o site oficial de uma clínica.</p>
+  <div class="barra">
+    <a class="marca" href="#conteudo"><span data-nome>Casa Vagar</span></a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#avaliacao">Avaliação</a>
+      <a href="#espaco">Espaço</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="botao botao-topo" href="#contato" data-agendar>Agendar pelo WhatsApp</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav" hidden>Menu</button>
+  </div>
+</header>
+
+<main id="conteudo" tabindex="-1">
+  <section class="hero">
+    <div class="hero-foto">
+      <img src="img/maos-1400.webp" srcset="img/maos-800.webp 800w, img/maos-1400.webp 1400w" sizes="(min-width: 800px) 60vw, 100vw" width="1400" height="1743" alt="Duas mãos se tocando com calma sobre um fundo claro" fetchpriority="high">
+    </div>
+    <div class="hero-texto">
+      <h1>Seu cuidado, no seu tempo.</h1>
+      <p>Tratamentos para o rosto e o corpo em <span data-cidade>Brasília</span>, sempre depois de uma avaliação individual.</p>
+      <a class="botao" id="cta-hero" href="#contato" data-agendar>Agendar pelo WhatsApp</a>
+    </div>
+  </section>
+
+  <section class="tratamentos" id="tratamentos" aria-labelledby="t-tratamentos">
+    <div class="miolo">
+      <div class="abre">
+        <h2 id="t-tratamentos">Seis tratamentos, feitos com atenção</h2>
+        <p>Nenhum deles usa injeção. Na avaliação, você entende qual combina com o seu momento.</p>
+      </div>
+
+      <div class="grupo">
+        <figure class="revela"><img loading="lazy" src="img/rosto-1200.webp" srcset="img/rosto-640.webp 640w, img/rosto-1200.webp 1200w" sizes="(min-width: 800px) 42vw, 92vw" width="1200" height="1512" alt="Mãos com um frasco e um conta-gotas diante de uma planta"></figure>
+        <div>
+          <h3>Rosto</h3>
+          <dl>
+            <div><dt>Limpeza de pele</dt><dd>Higienização, extração de cravos e máscara calmante.</dd><dd class="tempo">cerca de 70 min</dd></div>
+            <div><dt>Hidratação facial</dt><dd>Máscara e massagem com produtos escolhidos para o seu tipo de pele.</dd><dd class="tempo">cerca de 50 min</dd></div>
+            <div><dt>Massagem facial</dt><dd>Movimentos manuais e rolo de pedra no rosto, no pescoço e no colo.</dd><dd class="tempo">cerca de 40 min</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="grupo inverso">
+        <figure class="revela"><img loading="lazy" src="img/corpo-1200.webp" srcset="img/corpo-640.webp 640w, img/corpo-1200.webp 1200w" sizes="(min-width: 800px) 42vw, 92vw" width="1200" height="1082" alt="Mãos de uma profissional durante uma massagem nas costas"></figure>
+        <div>
+          <h3>Corpo</h3>
+          <dl>
+            <div><dt>Drenagem linfática manual</dt><dd>Toques leves e ritmados, feitos só com as mãos.</dd><dd class="tempo">cerca de 60 min</dd></div>
+            <div><dt>Massagem relaxante</dt><dd>Pressão média e ritmo lento, das costas aos pés.</dd><dd class="tempo">cerca de 60 min</dd></div>
+            <div><dt>Esfoliação corporal</dt><dd>Escova macia e creme esfoliante, com hidratação no final.</dd><dd class="tempo">cerca de 45 min</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="avaliacao" id="avaliacao" aria-labelledby="t-avaliacao">
+    <div class="miolo">
+      <div class="abre">
+        <h2 id="t-avaliacao">Tudo começa por uma avaliação</h2>
+        <p>Uma conversa de cerca de 40 minutos. Você sai sabendo o que faz sentido e decide depois, em casa se quiser.</p>
+      </div>
+      <ol class="passos">
+        <li><h3>Você conta</h3><p>O que incomoda, sua rotina, alergias, remédios em uso e tratamentos que já fez.</p></li>
+        <li><h3>A gente observa</h3><p>A profissional examina a pele ou a região do corpo e explica o que viu, sem termos difíceis.</p></li>
+        <li><h3>Você recebe o plano</h3><p>Tratamentos sugeridos, número de sessões e valores, tudo por escrito.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="espaco" id="espaco" aria-labelledby="t-espaco">
+    <div class="miolo">
+      <div class="abre">
+        <h2 id="t-espaco">Um lugar para desacelerar</h2>
+        <p>Salas individuais, luz baixa e intervalo entre os atendimentos, para ninguém esperar em pé.</p>
+      </div>
+      <div class="fotos">
+        <figure class="revela f1"><img loading="lazy" src="img/recepcao-1600.webp" srcset="img/recepcao-800.webp 800w, img/recepcao-1600.webp 1600w" sizes="(min-width: 800px) 60vw, 92vw" width="1600" height="1067" alt="Sala de estar clara, com sofá, almofadas e uma planta na mesa"><figcaption>Sala de espera</figcaption></figure>
+        <figure class="revela f2"><img loading="lazy" src="img/detalhe-1100.webp" srcset="img/detalhe-640.webp 640w, img/detalhe-1100.webp 1100w" sizes="(min-width: 800px) 32vw, 92vw" width="1100" height="1287" alt="Jarra de vidro com um ramo verde sobre uma mesa de madeira"><figcaption>Detalhe da recepção</figcaption></figure>
+        <figure class="revela f3"><img loading="lazy" src="img/sala-1600.webp" srcset="img/sala-800.webp 800w, img/sala-1600.webp 1600w" sizes="92vw" width="1600" height="1089" alt="Sala de atendimento com maca, toalhas e velas acesas"><figcaption>Sala de atendimento</figcaption></figure>
+      </div>
+      <p class="nota">Fotos ilustrativas de banco de imagens. No site da sua clínica entram as fotos do seu espaço.</p>
+    </div>
+  </section>
+
+  <section class="duvidas" id="duvidas" aria-labelledby="t-duvidas">
+    <div class="miolo colunas">
+      <h2 id="t-duvidas">Dúvidas frequentes</h2>
+      <div class="perguntas">
+        <details><summary>Preciso de avaliação antes do tratamento?</summary><p>Sim. É nela que a profissional confere se o tratamento é indicado para você.</p></details>
+        <details><summary>Quanto custa?</summary><p>Depende do plano. Os valores são informados por escrito na avaliação, antes de você decidir.</p></details>
+        <details><summary>Quantas sessões vou fazer?</summary><p>Varia de pessoa para pessoa. A sugestão vem na avaliação e pode mudar ao longo do caminho.</p></details>
+        <details><summary>Estou grávida ou em tratamento médico. Posso fazer?</summary><p>Avise na avaliação. Alguns tratamentos não são indicados nesses casos, e podemos pedir a liberação do seu médico.</p></details>
+        <details><summary>Vocês aplicam toxina botulínica ou preenchimento?</summary><p>Não. Trabalhamos só com tratamentos sem injeção.</p></details>
+        <details><summary>Posso remarcar?</summary><p>Pode. Avise pelo WhatsApp com um dia de antecedência, e a gente procura outro horário.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contato" id="contato" aria-labelledby="t-contato">
+    <div class="miolo colunas">
+      <div>
+        <h2 id="t-contato" tabindex="-1">Vamos marcar sua avaliação?</h2>
+        <dl class="dados">
+          <div><dt>Endereço</dt><dd>Rua de Exemplo, 100, <span data-cidade>Brasília</span></dd></div>
+          <div><dt>Horário</dt><dd>Segunda a sexta, das 9h às 19h</dd></div>
+          <div><dt>WhatsApp</dt><dd>(00) 00000-0000</dd></div>
+        </dl>
+      </div>
+      <form class="painel" id="form">
+        <fieldset><legend>O que você quer cuidar?</legend>
+          <div class="opcoes">
+            <label><input type="radio" name="area" value="rosto"><span>Rosto</span></label>
+            <label><input type="radio" name="area" value="corpo"><span>Corpo</span></label>
+            <label><input type="radio" name="area" value="" checked><span>Ainda não sei</span></label>
+          </div>
+        </fieldset>
+        <fieldset><legend>Qual o melhor horário?</legend>
+          <div class="opcoes">
+            <label><input type="radio" name="hora" value="de manhã"><span>Manhã</span></label>
+            <label><input type="radio" name="hora" value="à tarde"><span>Tarde</span></label>
+            <label><input type="radio" name="hora" value="" checked><span>Tanto faz</span></label>
+          </div>
+        </fieldset>
+        <button class="botao" id="enviar" type="submit">Agendar pelo WhatsApp</button>
+        <div class="conversa" id="conversa" role="status">
+          <div id="conversa-dentro">
+            <p class="para">Mensagem para <strong data-nome>Casa Vagar</strong></p>
+            <p class="balao" id="mensagem">Olá! Gostaria de agendar uma avaliação.</p>
+            <p class="explica">Demonstração: nada foi enviado. No site real, este botão abre o WhatsApp da clínica com a mensagem pronta.</p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="miolo">
+    <p class="marca"><span data-nome>Casa Vagar</span></p>
+    <p>Site de demonstração. Endereço, horários, tratamentos e telefone são exemplos. Este site não coleta dados.</p>
+  </div>
+</footer>
+
+<div class="fixo" id="fixo"><a class="botao" href="#contato" data-agendar>Agendar pelo WhatsApp</a></div>
+</body>
+</html>
